@@ -1,6 +1,6 @@
 # Noble
 ## Introduction
-Noble is a virtual machine (VM) and programming suite for the widely available Arduino platforms. Basically we're just trying to create a small virtual chip to run games on processors designed for embedded platforms, and to provide tools for writing games on this virtual chip. 
+Noble is a virtual machine (VM) and programming suite for the widely available Arduino platforms. This is a virtual chip designed to run games on processors designed for embedded platforms, and to provide tools for writing games on this virtual chip. 
 ### Why is this necessary?
 In general sense it's just for fun, but specifically because a virtual machine allows us to (in effect) change the operating behaviour of these chips without having to re-flash the ROM every time we want that change to occur. This is particularly suited for something like a low-power handheld console because it allows us to swap in new instructions in a similar manner to changing out game cartridges on conventional devices.
 ### How does this happen?
