@@ -4,7 +4,7 @@ There are a number of things to consider when designing the architecture for the
 
 Our target hardware is the most popular low-power boards produced by Arduino, so we can collate a table of the most popular boards for sale from the official Arduino website in order to see what the most popular micro-processors for these board are:
 
-### Arduino Popular Boards Table
+### Popular Arduino Boards Table
 
 | Arduino Board Name | Processor |
 |--------------------|---------|
@@ -19,7 +19,7 @@ Our target hardware is the most popular low-power boards produced by Arduino, so
 
 As we can see, most of the lower-end boards listed use a processor from the ATmega family, and the higher-end boards use a variety of 32-bit ARM processors. Further listing the specifications for the lower-end, we can make the following table detailing various hardware limitations and register architecture:
 
-### ATmega Popular Microprocessor Table
+### Popular ATmega Microprocessor Table
 
 | Processor Name | General Purpose Registers | Register Size | RAM | EEPROM | Program Memory |
 |----------------|---------------------------|---------------|-----|--------|----------------|
