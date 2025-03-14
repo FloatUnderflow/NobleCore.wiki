@@ -2,7 +2,7 @@
 
 There are a number of things to consider when designing the architecture for the VM. Most important to consider is the target hardware, because that will dictate a number of hard physical limits that will determine the overall design of our VM software.
 
-Our target hardware is the most popular low-power boards produced by Arduino, so we collate a table of the most popular boards for sale from the official Arduino website in order to see what the most popular micro-processors for these board are:
+Our target hardware is the most popular low-power boards produced by Arduino, so we can collate a table of the most popular boards for sale from the official Arduino website in order to see what the most popular micro-processors for these board are:
 
 ### Arduino Popular Boards Table
 
@@ -32,7 +32,7 @@ Unsurprisingly, most of the ATmega processors share a lot in common. Notably, th
 
 ## VM Architecture
 
-From our research and matching hardware parameters as closely as possible, the bounds for our register-based VM are as follows: 
+From our research and by matching hardware parameters as closely as possible, the bounds for our register-based VM are as follows: 
 - 32 x 8 bit general purpose registers.
 - 2048 bits maximum RAM usage at any time, but practically must be as low as possible to provide working memory to VM programs.
 - Maximum 32KB program footprint when flashed to hardware devices.
