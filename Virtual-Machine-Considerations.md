@@ -38,3 +38,6 @@ From our research and by matching hardware parameters as closely as possible, th
 - Maximum 32KB program footprint when flashed to hardware devices.
 
 The most likely area of issue with these parameters is keeping a low RAM footprint for the VM, because we need as much free RAM as possible for NobleLang programmers to make use of in their applications. If this proves insurmountable we will consider retargeting, likely to the ATmega2560.
+
+## Implementation Details
+While we want any VM implementation to be as fast as possible, the reality is that some efficiency will be lost just by introducing the layer of abstraction that a VM provides. With this in mind (and keeping in mind that we want to enjoy working on this project), we're going to forgo the speed and mental anguish of working assembly and implement our VM in something _much_ higher level: Arduino C++.
