@@ -37,4 +37,4 @@ From our research and matching hardware parameters as closely as possible, the b
 - 2048 bits maximum RAM usage at any time, but practically must be as low as possible to provide working memory to VM programs.
 - Maximum 32KB program footprint when flashed to hardware devices.
 
-The most likely area of issue with these parameters is the keeping a low RAM footprint for the VM, because we need as much free RAM as is feasible for NobleLang programmers to make use of in their applications. If this proves insurmountable we will consider retargeting. 
+The most likely area of issue with these parameters is keeping a low RAM footprint for the VM, because we need as much free RAM as possible for NobleLang programmers to make use of in their applications. If this proves insurmountable we will consider retargeting, likely to the ATmega2560.
