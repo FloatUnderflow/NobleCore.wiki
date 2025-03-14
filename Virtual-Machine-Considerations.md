@@ -6,7 +6,7 @@ Our target hardware is the most popular low-power boards produced by Arduino, so
 
 ### Arduino Popular Boards Table
 
-| Arduino Board Name | AVR CPU |
+| Arduino Board Name | Processor |
 |--------------------|---------|
 | Arduino Nano | ATmega328 |
 | Arduino Micro | ATmega32U4 | 
@@ -29,3 +29,12 @@ As we can see, most of the lower-end boards listed use a processor from the ATme
 | ATmega2560 | 32 | 8 bits | 8192 | 4096 | 256KB |
 
 Unsurprisingly, most of the ATmega processors share a lot in common. Notably, they all have 32 x 8 bit general purpose registers, and a minimum of 2048 bits RAM and 32KB of program memory. If we consider these our hardware maximum bounds we will be able to run our VM on all of the listed processors, so we will start there. If down the road this becomes infeasible we may consider changing hardware targets, but for now we considers these our maximum hardware parameters. 
+
+## VM Architecture
+
+From our research and matching hardware parameters as closely as possible, the bounds for our register-based VM are as follows: 
+- 32 x 8 bit general purpose registers.
+- 2048 bits maximum RAM usage at any time, but practically must be as low as possible to provide working memory to VM programs.
+- Maximum 32KB program footprint when flashed to hardware devices.
+
+The most likely area of issue with these parameters is the keeping a low RAM footprint for the VM, because we need as much free RAM as is feasible for NobleLang programmers to make use of in their applications. If this proves insurmountable we will consider retargeting. 
