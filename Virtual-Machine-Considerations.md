@@ -1,0 +1,30 @@
+## Thinking about Architecture
+
+There are a number of things to consider when designing the architecture for the VM. Most important to consider is the target hardware, because that will dictate a number of hard physical limits that will determine the overall design of our VM software.
+
+Our target hardware is the most popular low-power boards produced by Arduino, so we collate a table of the most popular boards for sale from the official Arduino website in order to see what the most popular micro-processors for these board are:
+
+### Arduino Popular Boards Table
+
+| Arduino Board Name | AVR CPU |
+|--------------------|---------|
+| Arduino Nano | ATmega328 |
+| Arduino Micro | ATmega32U4 | 
+| Arduino Leonardo | ATmega32U4 | 
+| Arduino Uno R3 | ATmega328P |
+| Arduino Mega R3 | ATmega2560 |
+| Arduino Zero | ATSAMD21G18, 32-Bit ARM® Cortex® M0+ |
+| Arduino GIGA R1 | STM32H747XIH6 |
+| Arduino Uno R1 Minima | R7FA4M1AB3CFM#AA0 |
+
+As we can see, most of the lower-end boards listed use a processor from the ATmega family, and the higher-end boards use a variety of 32-bit ARM processors. Further listing the specifications for the lower-end, we can make the following table detailing various hardware limitations and register architecture:
+
+### ATmega Popular Microprocessor Table
+
+| Processor Name | General Purpose Registers | Register Size | RAM | EEPROM | Program Memory |
+|----------------|---------------------------|---------------|-----|--------|----------------|
+| ATmega328P | 32 | 8 bits | 2048 | 1024 | 32KB |
+| ATmega328  | 32 | 8 bits | 2048 | 1024 | 32KB |
+| ATmega32U4 | 32 | 8 bits | 2560 | 1024 | 32KB |
+| ATmega2560 | 32 | 8 bits | 8192 | 4096 | 256KB |
+
