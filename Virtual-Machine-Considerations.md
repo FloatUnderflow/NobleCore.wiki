@@ -28,3 +28,4 @@ As we can see, most of the lower-end boards listed use a processor from the ATme
 | ATmega32U4 | 32 | 8 bits | 2560 | 1024 | 32KB |
 | ATmega2560 | 32 | 8 bits | 8192 | 4096 | 256KB |
 
+Unsurprisingly, most of the ATmega processors share a lot in common. Notably, they all have 32 x 8 bit general purpose registers, and a minimum of 2048 bits RAM and 32KB of program memory. If we consider these our hardware maximum bounds we will be able to run our VM on all of the listed processors, so we will start there. If down the road this becomes infeasible we may consider changing hardware targets, but for now we considers these our maximum hardware parameters. 
